@@ -1,0 +1,262 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #0d0f14;
+    font-family: Arial, sans-serif;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+header {
+    background: transparent;
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+nav a:hover, nav a.active {
+    color: cyan;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle, rgba(0,255,255,0.1), transparent);
+    animation: glowBackground 3s infinite alternate;
+}
+@keyframes glowBackground {
+    0% { background: radial-gradient(circle, rgba(0,255,255,0.15), transparent); }
+    100% { background: radial-gradient(circle, rgba(0,255,255,0.35), transparent); }
+}
+.hero-text h1 {
+    font-size: 2.5rem;
+}
+.hero-text .name {
+    font-size: 4rem;
+    font-weight: bold;
+}
+.hero-text h3 span {
+    color: cyan;
+}
+.hero-text p {
+    margin: 20px 0;
+    font-size: 1.1rem;
+}
+
+/* Social Icons */
+.social-icons {
+    margin: 20px 0;
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    transition: transform 0.3s, color 0.3s;
+}
+.social-icons a:hover {
+    color: cyan;
+    transform: scale(1.2);
+}
+
+/* Resume Button */
+.resume-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: cyan;
+    color: black;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    animation: glowPulse 1.5s infinite alternate;
+    transition: transform 0.3s;
+}
+.resume-btn:hover {
+    transform: scale(1.05);
+}
+@keyframes glowPulse {
+    0% { box-shadow: 0 0 5px cyan, 0 0 10px cyan inset; }
+    100% { box-shadow: 0 0 20px cyan, 0 0 40px cyan inset; }
+}
+
+/* Section Styling */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    position: relative;
+}
+section h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background: cyan;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Fade-in Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1.5s ease forwards;
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Glowing Separators */
+.glow-separator {
+    height: 4px;
+    width: 60%;
+    margin: 0 auto;
+    background: cyan;
+    border-radius: 2px;
+    box-shadow: 0 0 15px cyan, 0 0 30px cyan;
+    animation: glowSeparator 2s infinite alternate;
+}
+@keyframes glowSeparator {
+    0% { box-shadow: 0 0 10px cyan, 0 0 20px cyan; opacity: 0.7; }
+    100% { box-shadow: 0 0 20px cyan, 0 0 40px cyan; opacity: 1; }
+}
+/* Skills Section */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.skill-card {
+    background: rgba(0, 255, 255, 0.1);
+    border: 2px solid cyan;
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+.skill-card:hover {
+    background: rgba(0, 255, 255, 0.3);
+    transform: scale(1.1);
+    box-shadow: 0 0 20px cyan, 0 0 40px cyan;
+}
+
+/* Projects Section */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    text-align: left;
+    border: 2px solid transparent;
+    transition: transform 0.3s, border 0.3s, box-shadow 0.3s;
+}
+.project-card h3 {
+    font-size: 1.5rem;
+    color: cyan;
+    margin-bottom: 10px;
+}
+.project-card p {
+    font-size: 1rem;
+    color: #ccc;
+}
+.project-card:hover {
+    transform: translateY(-10px);
+    border: 2px solid cyan;
+    box-shadow: 0 0 20px cyan;
+}
+/* Projects Section */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: cyan;
+    margin-bottom: 30px;
+}
+
+.project-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #ccc;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border: 2px solid cyan;
+    box-shadow: 0 0 15px cyan, 0 0 30px cyan;
+}
+
+/* Fade-in Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
